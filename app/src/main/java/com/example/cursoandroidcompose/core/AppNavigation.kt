@@ -8,7 +8,8 @@ import androidx.navigation3.runtime.rememberNavBackStack
 import androidx.navigation3.ui.NavDisplay
 import com.example.cursoandroidcompose.composables.features.imc.IMCResultScreen
 import com.example.cursoandroidcompose.composables.features.imc.IMCScreen
-import com.example.cursoandroidcompose.composables.features.imc.MenuScreen
+import com.example.cursoandroidcompose.composables.features.MenuScreen
+import com.example.cursoandroidcompose.composables.features.imc.settings.SettingsScreen
 
 @Composable
 fun AppNavigation() {
@@ -17,7 +18,9 @@ fun AppNavigation() {
         entry<Menu>{
             MenuScreen(
                 modifier = Modifier.fillMaxWidth(),
-                onIMCSelected = {backStack.add(IMC)})
+                onIMCSelected = { backStack.add(IMC) },
+                onSettingSelected = {backStack.add(Settings)},
+            )
         }
 
         entry<IMC>{
@@ -26,9 +29,16 @@ fun AppNavigation() {
             }, onBackSelected = {backStack.removeLastOrNull()
             })
         }
+        /* Quita la clave IMCResult de la pila de llamada para  mostrar
+la pantalla anterior  que es la de menu  */
         entry<IMCResult>{
             data->
             IMCResultScreen (data.result, onBackSelected = {backStack.removeLastOrNull()})
+        }
+/* Quita la clave Settings de la pila de llamada para  mostrar
+la pantalla anterior  que es la de menu  */
+        entry <Settings>{
+            SettingsScreen(onBackSelected = {backStack.removeLastOrNull()})
         }
     })
 }

@@ -10,3 +10,6 @@ data object Menu: NavKey
 
 @Serializable
 data object IMC: NavKey
+
+@Serializable
+data object  Settings: NavKey

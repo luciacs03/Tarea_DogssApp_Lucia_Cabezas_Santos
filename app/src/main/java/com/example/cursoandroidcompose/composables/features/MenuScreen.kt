@@ -1,7 +1,5 @@
-package com.example.cursoandroidcompose.composables.features.imc
+package com.example.cursoandroidcompose.composables.features
 
-import android.widget.Button
-import android.widget.Space
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.height
@@ -14,12 +12,13 @@ import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun MenuScreen(modifier: Modifier = Modifier, onIMCSelected:() -> Unit) {
+fun MenuScreen(modifier: Modifier = Modifier,
+               onIMCSelected:() -> Unit,
+               onSettingSelected:()->Unit) {
     Scaffold(modifier = modifier, topBar = {
         TopAppBar(title = {Text("ArtistDevs App")} )
     }) {
@@ -32,8 +31,11 @@ fun MenuScreen(modifier: Modifier = Modifier, onIMCSelected:() -> Unit) {
                 Text("IMC Calculator")
             }
             Spacer(modifier = Modifier.height(24.dp))
-            Button(onClick = {}) {
-                Text("IMC Calculator")
+            Button(onClick = {
+                onSettingSelected()
+
+            }) {
+                Text("Setting")
             }
         }
     }
