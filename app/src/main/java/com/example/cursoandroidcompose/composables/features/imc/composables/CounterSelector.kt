@@ -20,7 +20,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.example.cursoandroidcompose.ui.theme.colorUnSelectedCard
+import com.example.cursoandroidcompose.ui.theme.colorBackgroundComponent
 
 @Composable
 fun CounterSelector(
@@ -44,7 +44,7 @@ fun CounterSelector(
 fun CounterCard(modifier:Modifier= Modifier, title: String="PESO", value: Int=90, onPlus: () -> Unit={}, onMinus: () -> Unit={}) {
     Card(modifier.height(180.dp
     ),
-        colors = CardDefaults.cardColors(containerColor = colorUnSelectedCard)){
+        colors = CardDefaults.cardColors(containerColor = colorBackgroundComponent)){
         Column(Modifier.fillMaxSize().padding(16.dp),
             verticalArrangement = Arrangement.spacedBy(16.dp),
             horizontalAlignment = Alignment.CenterHorizontally){

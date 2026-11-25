@@ -22,14 +22,16 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.example.cursoandroidcompose.composables.features.imc.composables.CounterSelector
 import com.example.cursoandroidcompose.composables.features.imc.composables.GenderSelector
 import com.example.cursoandroidcompose.composables.features.imc.composables.HeightSelector
-import com.example.cursoandroidcompose.ui.theme.AppBackground
+import com.example.cursoandroidcompose.ui.theme.colorAppBackground
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
+
 fun IMCScreen(onResultSelected: (Float)-> Unit={},
               onBackSelected:()->Unit={}) {
     var isMaleSelected by remember { mutableStateOf(true) }
@@ -42,7 +44,7 @@ fun IMCScreen(onResultSelected: (Float)-> Unit={},
        topBar = {
            TopAppBar(title ={ Text("IMC Calculadora")})
        },
-       containerColor =AppBackground
+       containerColor =colorAppBackground
 
    ) {
 

@@ -18,7 +18,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.example.cursoandroidcompose.ui.theme.colorUnSelectedCard
+import com.example.cursoandroidcompose.ui.theme.colorBackgroundComponent
 
 @Composable
 fun HeightSelector(height: Float, onHeightChange: (Float) -> Unit) {
@@ -28,7 +28,7 @@ fun HeightSelector(height: Float, onHeightChange: (Float) -> Unit) {
             .height(180.dp)
             .padding(16.dp),
         colors = CardDefaults.cardColors(
-            containerColor = colorUnSelectedCard
+            containerColor = colorBackgroundComponent
         )
     ){
         Column(modifier= Modifier.fillMaxSize().padding(24.dp),

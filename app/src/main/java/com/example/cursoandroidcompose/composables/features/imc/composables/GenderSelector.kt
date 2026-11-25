@@ -22,8 +22,8 @@ import androidx.compose.ui.text.style.LineHeightStyle
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.example.cursoandroidcompose.ui.theme.colorSelectedCard
-import com.example.cursoandroidcompose.ui.theme.colorUnSelectedCard
+import com.example.cursoandroidcompose.ui.theme.colorBackgroundComponent
+import com.example.cursoandroidcompose.ui.theme.colorBackgroundComponentSelected
 
 @Preview
 @Composable
@@ -66,10 +66,10 @@ fun GenderCard(
 ) {
     val colorContenedor = if (isSelected) {
         //Color.Red
-        colorSelectedCard
+        colorBackgroundComponentSelected
     } else {
         //Color.Blue
-        colorUnSelectedCard
+        colorBackgroundComponent
     }
 
     /*¡Ojo! Hacer clickable a Card, para
