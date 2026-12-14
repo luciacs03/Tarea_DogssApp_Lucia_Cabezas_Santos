@@ -11,4 +11,5 @@ data class Dog(
     val description: String,
     val image: String
 ) {
+    constructor() : this()
 }
