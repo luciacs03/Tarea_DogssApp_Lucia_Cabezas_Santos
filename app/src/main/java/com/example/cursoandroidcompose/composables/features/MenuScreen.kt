@@ -18,7 +18,8 @@ import androidx.compose.ui.unit.dp
 @Composable
 fun MenuScreen(modifier: Modifier = Modifier,
                onIMCSelected:() -> Unit,
-               onSettingSelected:()->Unit) {
+               onSettingSelected:()->Unit,
+               onDogsSelected:()-> Unit) {
     Scaffold(modifier = modifier, topBar = {
         TopAppBar(title = {Text("ArtistDevs App")} )
     }) {
@@ -36,6 +37,12 @@ fun MenuScreen(modifier: Modifier = Modifier,
 
             }) {
                 Text("Setting")
+            }
+            Spacer(modifier = Modifier.height(24.dp))
+            Button(onClick = {
+                onDogsSelected()
+            }) {
+                Text("Dogs")
             }
         }
     }

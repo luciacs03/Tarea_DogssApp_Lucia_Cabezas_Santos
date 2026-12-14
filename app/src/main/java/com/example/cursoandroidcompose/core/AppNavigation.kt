@@ -20,6 +20,7 @@ fun AppNavigation() {
                 modifier = Modifier.fillMaxWidth(),
                 onIMCSelected = { backStack.add(IMC) },
                 onSettingSelected = {backStack.add(Settings)},
+                onDogsSelected = {backStack.add(Dogs)}
             )
         }
 
@@ -39,6 +40,10 @@ la pantalla anterior  que es la de menu  */
 la pantalla anterior  que es la de menu  */
         entry <Settings>{
             SettingsScreen(onBackSelected = {backStack.removeLastOrNull()})
+        }
+
+        entry<Dogs> {
+            DogsScreen(onBackSelected = {backStack.removeLastOrNull()})
         }
     })
 }

@@ -13,3 +13,6 @@ data object IMC: NavKey
 
 @Serializable
 data object  Settings: NavKey
+
+@Serializable
+data object Dogs: NavKey
